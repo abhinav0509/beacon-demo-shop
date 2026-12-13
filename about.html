@@ -1,18 +1,42 @@
 <!doctype html>
 <html lang="en-GB">
-<head><meta charset="utf-8"><title>About us</title></head>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>About us | Fern &amp; Clay</title>
+<link rel="stylesheet" href="style.css">
+</head>
 <body>
+<header class="top">
+<a class="brand" href="./"><img src="img/logo.png" alt="Fern &amp; Clay" width="150" height="112"></a>
+<nav>
+<a href="shop.html">Shop</a>
+<a href="workshops.html">Workshops</a>
+<a href="about.html">About</a>
+<a href="contact.html">Contact</a>
+<a class="basket" href="contact.html"><img src="img/icon-basket.png" width="28" height="28" alt="Basket"></a>
+</nav>
+</header>
 <main>
 <h1>About the studio</h1>
-<img src="img/studio.jpg">
-<p>We started in a garage in 2019 with one kiln and a lot of broken plates.</p>
+<div class="split">
+<img src="img/studio.jpg" width="640" height="480">
+<p>We started in a garage in 2019 with one kiln and a lot of broken plates. Now there are two of us, three kilns and a small shop on Kiln Lane.</p>
+</div>
+<h2>The potters</h2>
+<div class="team">
+<figure><img src="img/ana.jpg" width="640" height="480"><figcaption>Ana throws the bowls and mixes every glaze.</figcaption></figure>
+<figure><img src="img/tom.jpg" width="640" height="480"><figcaption>Tom runs the kilns and the Saturday workshops.</figcaption></figure>
+</div>
+<h2>Our year</h2>
+<img class="chart" src="img/chart.png" width="480" height="360">
 <h2>Join the newsletter</h2>
-<form action="/subscribe" method="post">
+<form action="contact.html" class="inline">
 <label for="news-email">Email address</label>
 <input id="news-email" type="email" name="email">
-<input type="hidden" name="source" value="about">
 <button type="submit">Subscribe</button>
 </form>
 </main>
+<footer><p>Fern &amp; Clay, 12 Kiln Lane, Leeds. Open Tuesday to Saturday.</p><p class="note">A demo shop for <a href="https://github.com/abhinav0509/agentic-design-auditor">Tenji</a>. Nothing here is for sale.</p></footer>
 </body>
 </html>
