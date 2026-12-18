@@ -13,7 +13,7 @@ of five kinds Tenji fixes today:
   chart with no labels or data.
 - **Form fields without labels:** the sort menu, the quantity field, and two fields on the contact form.
 - **A spoken name that leaves out the words on screen:** the home page button shows "Shop the new
-  mugs" but is named "Browse the catalogue", so a voice control user who says what they see gets nothing.
+  mugs" but is named "New mugs", so a voice control user who says what they see gets nothing.
 - **A name where none is allowed:** the workshops heading is split into words for an animation. Each
   word is hidden from screen readers and the name sits on a plain `<span>`, so the heading is read as empty.
 
