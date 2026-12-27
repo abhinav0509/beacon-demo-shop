@@ -3,7 +3,7 @@
 body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 "Iowan Old Style",Georgia,serif}
 a{color:inherit}
 .top{display:flex;align-items:center;justify-content:space-between;gap:24px;padding:8px 40px;border-bottom:1px solid var(--line);background:var(--card)}
-.brand img{display:block;height:72px;width:auto;mix-blend-mode:multiply}
+.brand img{display:block;height:112px;margin:-18px 0 -18px -14px;width:auto;mix-blend-mode:multiply}
 nav{display:flex;align-items:center;gap:28px;font:15px/1 system-ui,sans-serif}
 nav a{text-decoration:none}
 nav a:hover{text-decoration:underline}
@@ -12,10 +12,16 @@ main{max-width:1040px;margin:0 auto;padding:40px}
 h1{font-size:2.6rem;line-height:1.1;font-weight:500;margin:0 0 20px}
 h2{font-size:1.3rem;font-weight:500;margin:16px 0 4px}
 img{max-width:100%;height:auto;border-radius:6px}
-.hero{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:center}
-.hero p{color:var(--muted);font-size:1.15rem}
+.home{max-width:none;padding:0 0 40px}
+.home>section{max-width:1040px;margin:0 auto;padding:0 40px;box-sizing:content-box}
+.wide{display:block;width:100%;border-radius:0}
+.hero{display:grid;grid-template-columns:1.1fr 1fr;gap:48px;align-items:start}
+.home>.hero{margin-top:48px}
+.hero h1{font-size:3.2rem;letter-spacing:-.01em;margin:0}
+.hero p{color:var(--muted);font-size:1.15rem;margin:4px 0 20px}
 .button,button{display:inline-block;background:var(--clay);color:#fff;border:0;border-radius:999px;padding:12px 22px;font:600 15px/1 system-ui,sans-serif;text-decoration:none;cursor:pointer}
 .divider{display:block;margin:32px auto;width:360px;height:90px;object-fit:cover;border-radius:0;mix-blend-mode:multiply}
+.three p,.grid p{font-size:1rem}
 .three{display:grid;grid-template-columns:repeat(3,1fr);gap:28px}
 .three p{color:var(--muted);margin:0}
 .toolbar{display:flex;justify-content:space-between;align-items:center;margin-bottom:20px;font-family:system-ui,sans-serif;color:var(--muted)}
@@ -38,4 +44,4 @@ figcaption{color:var(--muted);margin-top:8px}
 footer{border-top:1px solid var(--line);padding:24px 40px;color:var(--muted);font:14px/1.5 system-ui,sans-serif}
 footer p{margin:0}
 .note{margin-top:4px}
-@media (max-width:760px){.hero,.three,.product,.split,.team{grid-template-columns:1fr}.grid{grid-template-columns:1fr 1fr}.top{flex-direction:column;padding:12px 20px}main{padding:24px 20px}}
+@media (max-width:760px){.hero,.three,.product,.split,.team{grid-template-columns:1fr}.grid{grid-template-columns:1fr 1fr}.top{flex-direction:column;padding:12px 20px}main{padding:24px 20px}.home{padding:0 0 24px}.home>section{padding:0 20px}.hero h1{font-size:2.4rem}}
